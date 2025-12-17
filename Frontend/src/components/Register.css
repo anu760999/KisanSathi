@@ -1,0 +1,90 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: 
+    linear-gradient(rgba(17, 122, 203, 0.4), rgba(15, 164, 28, 0.4)),
+    url("../assets/singcss.jpg");
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+}
+
+.form-box {
+  background: #3e9758ec;
+  border-radius: 20px;
+  padding: 40px 50px;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(6, 6, 6, 0.2);
+}
+
+.form-toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.form-toggle button {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  background: #eee;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 8px;
+  margin: 0 5px;
+}
+
+.form-toggle button.active {
+  background: #2575fc;
+  color: #fff;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form input {
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.form button {
+  padding: 10px;
+  background: #2575fc;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #6a11cb;
+}
+
+.form-note {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.form-note span {
+  color: #2575fc;
+  cursor: pointer;
+  font-weight: 600;
+}
